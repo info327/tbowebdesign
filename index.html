@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lagerenthame - Ihre intelligente Lösung für Lagerverwaltung und Lagermiete">
+    <title>Lagerenthame - Intelligente Lagerverwaltung</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="4" y="8" width="24" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <rect x="8" y="4" width="16" height="4" rx="1" fill="currentColor"/>
+                        <line x1="12" y1="14" x2="20" y2="14" stroke="currentColor" stroke-width="2"/>
+                        <line x1="12" y1="19" x2="20" y2="19" stroke="currentColor" stroke-width="2"/>
+                        <line x1="12" y1="24" x2="16" y2="24" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span class="logo-text">Lagerenthame</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#features">Funktionen</a></li>
+                    <li><a href="#benefits">Vorteile</a></li>
+                    <li><a href="#pricing">Preise</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-secondary">Anmelden</button>
+                    <button class="btn btn-primary">Kostenlos starten</button>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Lagerverwaltung <br/>
+                        <span class="gradient-text">neu gedacht</span>
+                    </h1>
+                    <p class="hero-description">
+                        Optimieren Sie Ihre Lagerprozesse mit unserer intelligenten Plattform.
+                        Einfach, effizient und transparent - für Lagerbetreiber und Mieter.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-large">Jetzt kostenlos testen</button>
+                        <button class="btn btn-outline btn-large">Demo ansehen</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Aktive Lager</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">10.000+</div>
+                            <div class="stat-label">Zufriedene Kunden</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">99.9%</div>
+                            <div class="stat-label">Verfügbarkeit</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-card">
+                        <div class="card-header">
+                            <div class="card-icon">📦</div>
+                            <div class="card-status">Online</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Lager München-Nord</h3>
+                            <div class="card-metric">
+                                <span class="metric-label">Auslastung</span>
+                                <span class="metric-value">82%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 82%"></div>
+                            </div>
+                            <div class="card-grid">
+                                <div class="card-item">
+                                    <span class="item-label">Verfügbar</span>
+                                    <span class="item-value">45 m²</span>
+                                </div>
+                                <div class="card-item">
+                                    <span class="item-label">Belegt</span>
+                                    <span class="item-value">205 m²</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Intelligente Funktionen für Ihr Lager</h2>
+                <p class="section-description">
+                    Alles was Sie brauchen, um Ihr Lager effizient zu verwalten
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏢</div>
+                    <h3 class="feature-title">Lagerverwaltung</h3>
+                    <p class="feature-description">
+                        Verwalten Sie mehrere Lagerstandorte zentral und behalten Sie
+                        jederzeit den Überblick über Ihre Flächen.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Echtzeit-Analytics</h3>
+                    <p class="feature-description">
+                        Auslastung, Umsätze und Trends in Echtzeit verfolgen mit
+                        übersichtlichen Dashboards.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💳</div>
+                    <h3 class="feature-title">Automatische Abrechnung</h3>
+                    <p class="feature-description">
+                        Rechnungen und Zahlungen werden automatisch verarbeitet.
+                        SEPA, Kreditkarte und mehr.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3 class="feature-title">Zugangskontrolle</h3>
+                    <p class="feature-description">
+                        Digitale Zugangsberechtigungen mit QR-Codes oder
+                        PIN-Systemen für maximale Sicherheit.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3 class="feature-title">Mobile App</h3>
+                    <p class="feature-description">
+                        Verwalten Sie Ihr Lager von unterwegs mit unseren
+                        iOS und Android Apps.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3 class="feature-title">Mieter-Portal</h3>
+                    <p class="feature-description">
+                        Self-Service Portal für Ihre Mieter mit Vertrags- und
+                        Rechnungsübersicht.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="benefits-wrapper">
+                <div class="benefits-content">
+                    <h2 class="section-title">Warum Lagerenthame?</h2>
+                    <p class="section-description">
+                        Moderne Technologie für traditionelles Geschäft
+                    </p>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✅</div>
+                            <div class="benefit-text">
+                                <h4>Zeitersparnis</h4>
+                                <p>Bis zu 80% weniger Verwaltungsaufwand durch Automatisierung</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✅</div>
+                            <div class="benefit-text">
+                                <h4>Höhere Auslastung</h4>
+                                <p>Optimieren Sie Ihre Flächen und steigern Sie den Umsatz</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✅</div>
+                            <div class="benefit-text">
+                                <h4>Transparenz</h4>
+                                <p>Alle Daten und Kennzahlen immer im Blick</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✅</div>
+                            <div class="benefit-text">
+                                <h4>Zufriedene Mieter</h4>
+                                <p>Self-Service Portal und moderne Kommunikation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefits-visual">
+                    <div class="visual-card">
+                        <div class="visual-header">
+                            <h4>Vorher vs. Nachher</h4>
+                        </div>
+                        <div class="comparison">
+                            <div class="comparison-item">
+                                <span class="comparison-label">Verwaltungszeit</span>
+                                <div class="comparison-bar before">
+                                    <span>20h/Woche</span>
+                                </div>
+                            </div>
+                            <div class="comparison-item">
+                                <span class="comparison-label"></span>
+                                <div class="comparison-bar after">
+                                    <span>4h/Woche</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comparison">
+                            <div class="comparison-item">
+                                <span class="comparison-label">Auslastung</span>
+                                <div class="comparison-bar before" style="width: 70%">
+                                    <span>70%</span>
+                                </div>
+                            </div>
+                            <div class="comparison-item">
+                                <span class="comparison-label"></span>
+                                <div class="comparison-bar after" style="width: 95%">
+                                    <span>95%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Transparente Preise</h2>
+                <p class="section-description">
+                    Wählen Sie das passende Paket für Ihr Lager
+                </p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p>Für kleine Lager</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price">49€</span>
+                        <span class="period">/Monat</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Bis zu 500 m² Lagerfläche</li>
+                        <li>✓ 10 Mieteinheiten</li>
+                        <li>✓ Basis-Analytics</li>
+                        <li>✓ Automatische Abrechnung</li>
+                        <li>✓ E-Mail Support</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Auswählen</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Beliebt</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p>Für mittlere Lager</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price">149€</span>
+                        <span class="period">/Monat</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Bis zu 2.000 m² Lagerfläche</li>
+                        <li>✓ Unbegrenzte Mieteinheiten</li>
+                        <li>✓ Erweiterte Analytics</li>
+                        <li>✓ Automatische Abrechnung</li>
+                        <li>✓ Zugangskontrolle</li>
+                        <li>✓ Mobile App</li>
+                        <li>✓ Priority Support</li>
+                    </ul>
+                    <button class="btn btn-primary btn-full">Auswählen</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>Für große Lager</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price">Individuell</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Unbegrenzte Lagerfläche</li>
+                        <li>✓ Mehrere Standorte</li>
+                        <li>✓ Premium Analytics</li>
+                        <li>✓ API-Zugang</li>
+                        <li>✓ White-Label Option</li>
+                        <li>✓ Dedizierter Account Manager</li>
+                        <li>✓ 24/7 Support</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Kontakt aufnehmen</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Bereit für die digitale Lagerverwaltung?</h2>
+                <p>Starten Sie noch heute und optimieren Sie Ihre Prozesse</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-large">Kostenlos testen</button>
+                    <button class="btn btn-secondary btn-large">Beratung anfragen</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Kontaktieren Sie uns</h2>
+                    <p>Haben Sie Fragen? Wir helfen Ihnen gerne weiter.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4>E-Mail</h4>
+                                <p>info@lagerenthame.de</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p>+49 (0) 123 456789</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>Musterstraße 123<br>80331 München</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Nachricht</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Nachricht senden</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="8" width="24" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <rect x="8" y="4" width="16" height="4" rx="1" fill="currentColor"/>
+                            <line x1="12" y1="14" x2="20" y2="14" stroke="currentColor" stroke-width="2"/>
+                            <line x1="12" y1="19" x2="20" y2="19" stroke="currentColor" stroke-width="2"/>
+                            <line x1="12" y1="24" x2="16" y2="24" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="logo-text">Lagerenthame</span>
+                    </div>
+                    <p>Intelligente Lagerverwaltung für die moderne Zeit.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Produkt</h4>
+                    <ul>
+                        <li><a href="#features">Funktionen</a></li>
+                        <li><a href="#pricing">Preise</a></li>
+                        <li><a href="#">Updates</a></li>
+                        <li><a href="#">Roadmap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Unternehmen</h4>
+                    <ul>
+                        <li><a href="#">Über uns</a></li>
+                        <li><a href="#">Karriere</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="#">Datenschutz</a></li>
+                        <li><a href="#">AGB</a></li>
+                        <li><a href="#">Impressum</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lagerenthame. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
